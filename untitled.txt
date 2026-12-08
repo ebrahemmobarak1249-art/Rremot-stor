@@ -1,0 +1,15 @@
+
+
+ `index.html` 
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>صفحتي الأولى</title>
+</head>
+<body>
+  <h1>أهلاً أنا مبرمج!</h1>
+  <p>بدأت رحلتي في برمجة المواقع.</p>
+</body>
+</html>
+```
