@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المتجر الرقمي والكتاب الرئيسي</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #22c55e;
+      --accent-dark: #16a34a;
+      --gold: #f59e0b;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 16px;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header {
+      text-align: center;
+      padding: 24px 16px;
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 20px;
+    }
+    header h1 { font-size: 1.6rem; margin-bottom: 8px; }
+    header p { color: var(--muted); font-size: 0.95rem; }
+    .master-book {
+      background: linear-gradient(135deg, #292524, #1e293b);
+      border: 2px solid var(--gold);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--gold);
+      color: #0f172a;
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .master-book h2 { font-size: 1.3rem; margin-bottom: 8px; }
+    .master-book p { color: #e2e8f0; margin-bottom: 14px; font-size: 0.95rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    @media (min-width: 640px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .card h3 { font-size: 1.1rem; color: #f8fafc; }
+    .card p { color: var(--muted); font-size: 0.9rem; }
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      transition: background 0.2s ease;
+    }
+    .btn:hover { background: var(--accent-dark); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>المتجر الرقمي المتكامل</h1>
+      <p>اختر القسم المناسب أو اطلب الكتاب الرئيسي مباشرة عبر واتساب</p>
+    </header>
+
+    <section class="master-book">
+      <span class="badge">الكتاب الرئيسي</span>
+      <h2>الكتاب الرئيسي الشامل (Master Book)</h2>
+      <p>الدليل الأساسي الكامل لبناء وتشغيل المشاريع الرقمية وتنظيم العمل خطوة بخطوة.</p>
+      <a class="btn" target="_blank" rel="noopener"
+         href="https://wa.me/966531045480?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%20(Master%20Book).">
+        اطلب الكتاب الرئيسي عبر واتساب
+      </a>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <div>
+          <h3>1. تطوير الذات والإنتاجية</h3>
+          <p>أدوات عملية لتنظيم الوقت وبناء العادات وتحقيق الأهداف اليومية.</p>
+        </div>
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://wa.me/966531045480?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%D8%AA%D8%AC%20%D9%85%D9%86%20%D9%82%D8%B3%D9%85%20%D8%AA%D8%B7%D9%88%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B0%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC%D9%8A%D8%A9.">
+          اطلب عبر واتساب
+        </a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>2. التجارة الإلكترونية والمبيعات</h3>
+          <p>خطط وقوالب جاهزة لإطلاق المتاجر وتحسين تحويل الزوار إلى عملاء.</p>
+        </div>
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://wa.me/966531045480?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%D8%AA%D8%AC%20%D9%85%D9%86%20%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA.">
+          اطلب عبر واتساب
+        </a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>3. التسويق وصناعة المحتوى</h3>
+          <p>أفكار حملات ونماذج محتوى جذابة لزيادة الوصول والتفاعل.</p>
+        </div>
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://wa.me/966531045480?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%D8%AA%D8%AC%20%D9%85%D9%86%20%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%20%D9%88%D8%B5%D9%86%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%88%D9%89.">
+          اطلب عبر واتساب
+        </a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>4. العمل الحر والخدمات عن بُعد</h3>
+          <p>إرشادات عملية لتقديم الخدمات وتنظيم المشاريع والعمل مع العملاء.</p>
+        </div>
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://wa.me/966531045480?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%D8%AA%D8%AC%20%D9%85%D9%86%20%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%B9%D9%85%D9%84%20%D8%A7%D9%84%D8%AD%D8%B1%20%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%B9%D9%86%20%D8%A8%D9%8F%D8%B9%D8%AF.">
+          اطلب عبر واتساب
+        </a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>5. القوالب والملفات الجاهزة</h3>
+          <p>نماذج منظمة ومستندات جاهزة للتعديل لتوفير الوقت والجهد.</p>
+        </div>
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://wa.me/966531045480?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%D8%AA%D8%AC%20%D9%85%D9%86%20%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D9%82%D9%88%D8%A7%D9%84%D8%A8%20%D9%88%D8%A7%D9%84%D9%85%D9%84%D9%81%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D8%A7%D9%87%D8%B2%D8%A9.">
+          اطلب عبر واتساب
+        </a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h3>6. الاستشارات والتوجيه المباشر</h3>
+          <p>تواصل مباشر لتحديد المسار الأنسب ومراجعة خطوات مشروعك.</p>
+        </div>
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://wa.me/966531045480?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%85%D9%86%20%D9%82%D8%B3%D9%85%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%AC%D9%8A%D9%87%20%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1.">
+          اطلب عبر واتساب
+        </a>
+      </article>
+    </section>
+
+    <footer>جميع الطلبات تتحول مباشرة إلى واتساب: 966531045480</footer>
+  </div>
+</body>
+</html>
